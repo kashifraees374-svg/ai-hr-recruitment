@@ -1,0 +1,17 @@
+backendenv/
+backend/.env
+frontend/.env
+__pycache__/
+*.pyc
+backend/recruitment.db
+backend/uploads/
+.venv/
+.env
+.env.*
+!.env.example
+*.db
+node_modules/
+dist/
+
+backend/app/uploads/resumes/*
+backend/app/uploads/jobs/*
